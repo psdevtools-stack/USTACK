@@ -1,0 +1,79 @@
+{
+  "initialBtc": 1,
+  "initialUsd": 0,
+  "staleAfterSeconds": 300,
+  "confirmationDurationSeconds": 300,
+  "minimumObservations": 1,
+  "smoothing": {
+    "enabled": false,
+    "method": "none",
+    "windowSize": 5,
+    "emaAlpha": 0.3
+  },
+  "threshold": {
+    "base": 0.02,
+    "minimum": 0.01,
+    "maximum": 0.05,
+    "volatilityAdjustment": false,
+    "volatilityWindow": 20,
+    "volatilityCoefficient": 1
+  },
+  "hysteresis": {
+    "enabled": false,
+    "pct": 0
+  },
+  "cooldown": {
+    "enabled": false,
+    "durationSeconds": 0
+  },
+  "referencePolicy": "recovery_reset",
+  "execution": {
+    "executionDelaySeconds": 0,
+    "feePct": 0,
+    "slippagePct": 0,
+    "spreadPct": 0,
+    "failureRate": 0,
+    "unknownRate": 0,
+    "partialRate": 0
+  },
+  "randomSeed": 1,
+  "validationWarnings": [],
+  "quality": {
+    "datasetId": "simulation/data/example.csv",
+    "metadata": {
+      "datasetId": "simulation/data/example.csv",
+      "provider": "Undocumented local input",
+      "instrument": "BTC/USD",
+      "quoteCurrency": "USD",
+      "resolution": "60s observed interval",
+      "timestampSemantics": "Dataset timestamp; semantics must be supplied by dataset owner",
+      "timezone": "UTC after normalization",
+      "retrievedAt": "unknown",
+      "coverageStart": "2026-01-01T00:00:00.000Z",
+      "coverageEnd": "2026-01-01T00:09:00.000Z",
+      "transformationNotes": [
+        "Parsed without interpolation",
+        "Normalized timestamps to ISO UTC",
+        "Sorted simulator observations chronologically"
+      ]
+    },
+    "observations": 10,
+    "validObservations": 10,
+    "invalidObservations": 0,
+    "duplicateTimestamps": 0,
+    "outOfOrderObservations": 0,
+    "zeroPrices": 0,
+    "negativePrices": 0,
+    "extremeJumps": 0,
+    "firstTimestamp": "2026-01-01T00:00:00.000Z",
+    "lastTimestamp": "2026-01-01T00:09:00.000Z",
+    "totalDurationSeconds": 540,
+    "expectedObservations": 10,
+    "missingObservations": 0,
+    "longestGapSeconds": 60,
+    "averageIntervalSeconds": 60,
+    "medianIntervalSeconds": 60,
+    "maximumIntervalSeconds": 60,
+    "warnings": []
+  }
+}

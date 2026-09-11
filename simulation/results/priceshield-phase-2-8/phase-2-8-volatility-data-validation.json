@@ -1,0 +1,273 @@
+{
+  "phase": "2.8",
+  "frozenBaseline": {
+    "strategy": "V2_FULL",
+    "dataset": "binance-btcusdt-1m-2020-2026-07-v1",
+    "configHash": "06e3b4214d529e2a02b9b2e3ed0c75321b6fd980b8277206d68403543e087931"
+  },
+  "independentDataset": {
+    "status": "BLOCKED",
+    "provider": null,
+    "dataset": null,
+    "hash": null,
+    "coverage": null,
+    "reason": "No approved independent real BTC/USD dataset was available; no copied or synthetic substitute was used."
+  },
+  "originalDataset": {
+    "path": "data/priceshield/normalized/binance-btcusdt-1m.csv",
+    "sha256": "ca142a3a14c9358b37ba7d4a0db97f3b4c1cce9bfa70295faacb2ed0c56edaf5",
+    "rowCount": 3459435,
+    "firstTimestamp": "2020-01-01T00:00:00.000Z",
+    "lastTimestamp": "2026-07-31T23:59:00.000Z",
+    "missingObservations": 2325,
+    "duplicateTimestamps": 0,
+    "invalidObservations": 0
+  },
+  "volatilityMetric": {
+    "formula": "sqrt(sum((price_t / price_(t-1) - 1)^2) / (N - 1)) * sqrt(525600) * 100",
+    "priceSeries": "normalized priceUsd observations",
+    "sampling": "1-minute observations",
+    "lookbackMinutes": 43200,
+    "annualizationFactor": "sqrt(525600)",
+    "units": "percentage points",
+    "highThresholdPct": 8,
+    "lowThresholdPct": 2,
+    "gap": "LOW < volatility < HIGH",
+    "inclusiveThresholds": true
+  },
+  "volatilityDistribution": {
+    "count": 40,
+    "minimumPct": 23.503133706758003,
+    "maximumPct": 70.0542672742311,
+    "meanPct": 46.11372544678105,
+    "medianPct": 43.63408709731878,
+    "standardDeviationPct": 11.535873293669772,
+    "p01Pct": 23.503133706758003,
+    "p05Pct": 26.15076309577706,
+    "p10Pct": 31.271509875933262,
+    "p25Pct": 37.93676758615243,
+    "p50Pct": 43.63408709731878,
+    "p75Pct": 52.85715312773479,
+    "p90Pct": 61.908561792309946,
+    "p95Pct": 64.2524670846558,
+    "p99Pct": 66.96071894762657
+  },
+  "classificationCounts": {
+    "HIGH": 40,
+    "LOW": 0,
+    "GAP": 0
+  },
+  "directionCounts": {
+    "BULL": 16,
+    "BEAR": 15,
+    "SIDEWAYS": 9
+  },
+  "combinedCounts": {
+    "BEAR+HIGH": 15,
+    "BULL+HIGH": 16,
+    "SIDEWAYS+HIGH": 9
+  },
+  "stateSpans": [
+    {
+      "state": "BEAR+HIGH",
+      "start": "2023-05-16T23:59:00.000Z",
+      "end": "2023-07-15T23:59:00.000Z",
+      "featureCount": 2
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2023-07-15T23:59:00.000Z",
+      "end": "2023-08-14T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "SIDEWAYS+HIGH",
+      "start": "2023-08-14T23:59:00.000Z",
+      "end": "2023-09-13T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BEAR+HIGH",
+      "start": "2023-09-13T23:59:00.000Z",
+      "end": "2023-10-13T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "SIDEWAYS+HIGH",
+      "start": "2023-10-13T23:59:00.000Z",
+      "end": "2023-11-12T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2023-11-12T23:59:00.000Z",
+      "end": "2024-02-10T23:59:00.000Z",
+      "featureCount": 3
+    },
+    {
+      "state": "SIDEWAYS+HIGH",
+      "start": "2024-02-10T23:59:00.000Z",
+      "end": "2024-03-11T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2024-03-11T23:59:00.000Z",
+      "end": "2024-04-10T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "SIDEWAYS+HIGH",
+      "start": "2024-04-10T23:59:00.000Z",
+      "end": "2024-05-10T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BEAR+HIGH",
+      "start": "2024-05-10T23:59:00.000Z",
+      "end": "2024-06-09T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2024-06-09T23:59:00.000Z",
+      "end": "2024-07-09T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BEAR+HIGH",
+      "start": "2024-07-09T23:59:00.000Z",
+      "end": "2024-08-08T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2024-08-08T23:59:00.000Z",
+      "end": "2024-09-07T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BEAR+HIGH",
+      "start": "2024-09-07T23:59:00.000Z",
+      "end": "2024-10-07T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2024-10-07T23:59:00.000Z",
+      "end": "2025-01-06T23:59:00.000Z",
+      "featureCount": 3
+    },
+    {
+      "state": "SIDEWAYS+HIGH",
+      "start": "2025-01-06T23:59:00.000Z",
+      "end": "2025-02-05T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BEAR+HIGH",
+      "start": "2025-02-05T23:59:00.000Z",
+      "end": "2025-05-06T23:59:00.000Z",
+      "featureCount": 3
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2025-05-06T23:59:00.000Z",
+      "end": "2025-06-05T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "SIDEWAYS+HIGH",
+      "start": "2025-06-05T23:59:00.000Z",
+      "end": "2025-07-05T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2025-07-05T23:59:00.000Z",
+      "end": "2025-09-03T23:59:00.000Z",
+      "featureCount": 2
+    },
+    {
+      "state": "SIDEWAYS+HIGH",
+      "start": "2025-09-03T23:59:00.000Z",
+      "end": "2025-10-03T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2025-10-03T23:59:00.000Z",
+      "end": "2025-11-02T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BEAR+HIGH",
+      "start": "2025-11-02T23:59:00.000Z",
+      "end": "2026-01-01T23:59:00.000Z",
+      "featureCount": 2
+    },
+    {
+      "state": "SIDEWAYS+HIGH",
+      "start": "2026-01-01T23:59:00.000Z",
+      "end": "2026-01-31T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BEAR+HIGH",
+      "start": "2026-01-31T23:59:00.000Z",
+      "end": "2026-04-01T23:59:00.000Z",
+      "featureCount": 2
+    },
+    {
+      "state": "SIDEWAYS+HIGH",
+      "start": "2026-04-01T23:59:00.000Z",
+      "end": "2026-05-01T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2026-05-01T23:59:00.000Z",
+      "end": "2026-05-31T23:59:00.000Z",
+      "featureCount": 1
+    },
+    {
+      "state": "BEAR+HIGH",
+      "start": "2026-05-31T23:59:00.000Z",
+      "end": "2026-07-30T23:59:00.000Z",
+      "featureCount": 2
+    },
+    {
+      "state": "BULL+HIGH",
+      "start": "2026-07-30T23:59:00.000Z",
+      "end": "2026-07-30T23:59:00.000Z",
+      "featureCount": 1
+    }
+  ],
+  "thresholdCrossings": {
+    "highFeaturePct": 100,
+    "lowFeaturePct": 0,
+    "gapFeaturePct": 0
+  },
+  "phase27Comparison": {
+    "correctedClassifier": "VALID",
+    "thresholdSensitivity": "HIGH",
+    "executionSensitivity": "HIGH",
+    "regimeSensitivity": "MEDIUM",
+    "dataSourceSensitivity": "INCONCLUSIVE",
+    "overallRobustness": "HIGH"
+  },
+  "classifications": {
+    "parameterSensitivity": "HIGH",
+    "executionSensitivity": "HIGH",
+    "regimeSensitivity": "MEDIUM",
+    "dataSourceSensitivity": "INCONCLUSIVE",
+    "overallRobustness": "HIGH"
+  },
+  "blockers": [
+    "Independent dataset acquisition blocked",
+    "Independent reconciliation and event agreement unavailable",
+    "PostgreSQL integration unavailable on local port 5432"
+  ],
+  "recommendation": "Obtain an approved independent BTC/USD dataset; do not retune V2_FULL or enter shadow mode.",
+  "volatilityDiagnosis": "THRESHOLD OUTSIDE DISTRIBUTION"
+}

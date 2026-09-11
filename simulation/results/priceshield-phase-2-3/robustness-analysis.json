@@ -1,0 +1,103 @@
+{
+  "classification": "HIGHLY SENSITIVE",
+  "criteria": "Validation return range <=2 percentage points is ROBUST; <=8 is MODERATELY SENSITIVE; otherwise HIGHLY SENSITIVE. OOS values are sensitivity observations only.",
+  "frozenConfigHash": "06e3b4214d529e2a02b9b2e3ed0c75321b6fd980b8277206d68403543e087931",
+  "frozenValidation": {
+    "split": "VALIDATION",
+    "scenario": "base-realistic",
+    "strategy": "V2_FULL",
+    "observations": 865440,
+    "start": "2023-04-17T00:00:00.000Z",
+    "end": "2024-12-07T23:59:00.000Z",
+    "returnPct": 24.01548213042839,
+    "finalPortfolioValueUsd": 37583.20189833165,
+    "portfolioMaximumDrawdownPct": 15.002574116757064,
+    "underlyingBtcMaximumDrawdownPct": 33.12351221014445,
+    "protectionEntries": 66,
+    "protectionExits": 65,
+    "switches": 131,
+    "roundTrips": 65,
+    "whipsaws": 1,
+    "timeProtectedPct": 21.231056234706113,
+    "totalExecutionCost": 0,
+    "costPct": 0,
+    "opportunityCostVsBtcPct": 205.4059547493202,
+    "missingObservations": 2325,
+    "unresolvedExecutions": 0,
+    "audit": {
+      "startingPortfolioValueUsd": 30305.25,
+      "endingPortfolioValueUsd": 37583.20189833165,
+      "minimumPortfolioValueUsd": 25877.64299695081,
+      "minimumBtcBalance": 0,
+      "minimumUsdBalance": -3.637978807091713e-12,
+      "maximumBtcBalance": 1,
+      "maximumUsdBalance": 40977.10608732345,
+      "executionCount": 131,
+      "totalExecutionCost": 0,
+      "unresolvedExecutions": 0,
+      "negativeBalanceEvents": []
+    }
+  },
+  "perturbations": [
+    {
+      "name": "threshold-lower",
+      "validationReturnPct": 12.091126993735891,
+      "validationPortfolioMaximumDrawdownPct": 14.119466201584919,
+      "validationSwitches": 141,
+      "validationWhipsaws": 2,
+      "oosReturnPct": -2.833000529035512,
+      "oosPortfolioMaximumDrawdownPct": 10.229210535478117,
+      "oosSwitches": 33
+    },
+    {
+      "name": "threshold-higher",
+      "validationReturnPct": 30.23473651707842,
+      "validationPortfolioMaximumDrawdownPct": 13.172270421475151,
+      "validationSwitches": 119,
+      "validationWhipsaws": 1,
+      "oosReturnPct": -11.829898402826956,
+      "oosPortfolioMaximumDrawdownPct": 22.37004029419895,
+      "oosSwitches": 45
+    },
+    {
+      "name": "cooldown-shorter",
+      "validationReturnPct": 24.01548213042839,
+      "validationPortfolioMaximumDrawdownPct": 15.002574116757064,
+      "validationSwitches": 131,
+      "validationWhipsaws": 1,
+      "oosReturnPct": -8.992637182212215,
+      "oosPortfolioMaximumDrawdownPct": 17.864246921242465,
+      "oosSwitches": 41
+    },
+    {
+      "name": "cooldown-longer",
+      "validationReturnPct": 24.01548213042839,
+      "validationPortfolioMaximumDrawdownPct": 15.002574116757064,
+      "validationSwitches": 131,
+      "validationWhipsaws": 1,
+      "oosReturnPct": -8.992637182212215,
+      "oosPortfolioMaximumDrawdownPct": 17.864246921242465,
+      "oosSwitches": 41
+    },
+    {
+      "name": "confirmation-shorter",
+      "validationReturnPct": 24.264800227380512,
+      "validationPortfolioMaximumDrawdownPct": 14.746996287667605,
+      "validationSwitches": 133,
+      "validationWhipsaws": 1,
+      "oosReturnPct": -7.7865491887631695,
+      "oosPortfolioMaximumDrawdownPct": 17.191201201576256,
+      "oosSwitches": 41
+    },
+    {
+      "name": "confirmation-longer",
+      "validationReturnPct": 22.379106406016636,
+      "validationPortfolioMaximumDrawdownPct": 14.211600884237185,
+      "validationSwitches": 125,
+      "validationWhipsaws": 1,
+      "oosReturnPct": 3.7357663205947578,
+      "oosPortfolioMaximumDrawdownPct": 5.695581673538387,
+      "oosSwitches": 23
+    }
+  ]
+}

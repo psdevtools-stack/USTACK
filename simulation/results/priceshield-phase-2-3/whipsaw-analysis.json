@@ -1,0 +1,115 @@
+{
+  "dataset": "binance-btcusdt-1m-2020-2026-07-v1",
+  "definition": "A whipsaw is a successful protection entry followed by recovery, then a BTC price reversal of at least 5% within six hours, with positive opportunity cost versus remaining in BTC. The window and threshold are fixed for this run.",
+  "aggregate": [
+    {
+      "strategy": "BUY_AND_HOLD",
+      "scenario": "zero-cost",
+      "totalProtectionEntries": 0,
+      "totalProtectionExits": 0,
+      "totalSwitches": 0,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "ALWAYS_STABLE",
+      "scenario": "zero-cost",
+      "totalProtectionEntries": 0,
+      "totalProtectionExits": 0,
+      "totalSwitches": 0,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "SIMPLE_DEFENSIVE",
+      "scenario": "zero-cost",
+      "totalProtectionEntries": 22,
+      "totalProtectionExits": 21,
+      "totalSwitches": 43,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "V2_FULL",
+      "scenario": "zero-cost",
+      "totalProtectionEntries": 21,
+      "totalProtectionExits": 20,
+      "totalSwitches": 41,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "BUY_AND_HOLD",
+      "scenario": "base-realistic",
+      "totalProtectionEntries": 0,
+      "totalProtectionExits": 0,
+      "totalSwitches": 0,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "ALWAYS_STABLE",
+      "scenario": "base-realistic",
+      "totalProtectionEntries": 0,
+      "totalProtectionExits": 0,
+      "totalSwitches": 0,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "SIMPLE_DEFENSIVE",
+      "scenario": "base-realistic",
+      "totalProtectionEntries": 22,
+      "totalProtectionExits": 21,
+      "totalSwitches": 43,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "V2_FULL",
+      "scenario": "base-realistic",
+      "totalProtectionEntries": 21,
+      "totalProtectionExits": 20,
+      "totalSwitches": 41,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "BUY_AND_HOLD",
+      "scenario": "stress",
+      "totalProtectionEntries": 0,
+      "totalProtectionExits": 0,
+      "totalSwitches": 0,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "ALWAYS_STABLE",
+      "scenario": "stress",
+      "totalProtectionEntries": 0,
+      "totalProtectionExits": 0,
+      "totalSwitches": 0,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "SIMPLE_DEFENSIVE",
+      "scenario": "stress",
+      "totalProtectionEntries": 22,
+      "totalProtectionExits": 21,
+      "totalSwitches": 43,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    },
+    {
+      "strategy": "V2_FULL",
+      "scenario": "stress",
+      "totalProtectionEntries": 21,
+      "totalProtectionExits": 20,
+      "totalSwitches": 41,
+      "whipsawCount": 0,
+      "whipsawRate": 0
+    }
+  ],
+  "events": []
+}

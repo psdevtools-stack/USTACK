@@ -1,0 +1,29 @@
+[
+  {
+    "timestamp": "2026-01-01T00:00:00.000Z",
+    "type": "INITIALIZED",
+    "strategy": "CURRENT_BASELINE",
+    "price": 100000,
+    "stateBefore": "BTC",
+    "stateAfter": "BTC",
+    "reason": "INITIALIZED"
+  },
+  {
+    "timestamp": "2026-01-01T00:03:00.000Z",
+    "type": "PROTECTION_CONFIRMATION_STARTED",
+    "strategy": "CURRENT_BASELINE",
+    "price": 98000,
+    "stateBefore": "BTC",
+    "stateAfter": "CONFIRMING_PROTECTION",
+    "reason": "PROTECTION_CONFIRMATION_STARTED"
+  },
+  {
+    "timestamp": "2026-01-01T00:08:00.000Z",
+    "type": "PROTECTION_CONFIRMATION_CANCELLED",
+    "strategy": "CURRENT_BASELINE",
+    "price": 100000,
+    "stateBefore": "CONFIRMING_PROTECTION",
+    "stateAfter": "BTC",
+    "reason": "PROTECTION_CONFIRMATION_CANCELLED"
+  }
+]

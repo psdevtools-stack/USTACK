@@ -1,0 +1,32 @@
+[
+  {
+    "split": "EXPLORATION",
+    "start": "2020-01-01T00:00:00.000Z",
+    "end": "2023-04-16T23:59:30.000Z",
+    "lastObservation": "2023-04-16T23:59:00.000Z",
+    "observations": 1728555,
+    "interval": "[start,end)",
+    "startIndex": 0,
+    "endIndex": 1728555
+  },
+  {
+    "split": "VALIDATION",
+    "start": "2023-04-16T23:59:30.000Z",
+    "end": "2024-12-07T23:59:15.000Z",
+    "lastObservation": "2024-12-07T23:59:00.000Z",
+    "observations": 865440,
+    "interval": "[start,end)",
+    "startIndex": 1728555,
+    "endIndex": 2593995
+  },
+  {
+    "split": "OUT_OF_SAMPLE",
+    "start": "2024-12-07T23:59:15.000Z",
+    "end": "2026-08-01T00:00:00.000Z",
+    "lastObservation": "2026-07-31T23:59:00.000Z",
+    "observations": 865440,
+    "interval": "[start,end)",
+    "startIndex": 2593995,
+    "endIndex": 3459435
+  }
+]

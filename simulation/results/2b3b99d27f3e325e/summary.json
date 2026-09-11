@@ -1,0 +1,11 @@
+{
+  "simulationId": "2b3b99d27f3e325e",
+  "dataset": "simulation/data/example.csv",
+  "strategy": "CURRENT_BASELINE",
+  "dateRange": {
+    "start": "2026-01-01T00:00:00.000Z",
+    "end": "2026-01-01T00:09:00.000Z"
+  },
+  "eventCount": 3,
+  "executionCount": 0
+}

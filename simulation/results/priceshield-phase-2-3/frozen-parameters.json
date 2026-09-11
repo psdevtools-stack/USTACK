@@ -1,0 +1,49 @@
+{
+  "datasetVersion": "binance-btcusdt-1m-2020-2026-07-v1",
+  "strategy": "V2_FULL",
+  "config": {
+    "initialBtc": 1,
+    "initialUsd": 0,
+    "staleAfterSeconds": 300,
+    "confirmationDurationSeconds": 300,
+    "minimumObservations": 5,
+    "smoothing": {
+      "enabled": true,
+      "method": "median",
+      "windowSize": 5,
+      "emaAlpha": 0.3
+    },
+    "threshold": {
+      "base": 0.02,
+      "minimum": 0.01,
+      "maximum": 0.05,
+      "volatilityAdjustment": true,
+      "volatilityWindow": 20,
+      "volatilityCoefficient": 1
+    },
+    "hysteresis": {
+      "enabled": true,
+      "pct": 0.01
+    },
+    "cooldown": {
+      "enabled": true,
+      "durationSeconds": 1800
+    },
+    "referencePolicy": "recovery_reset",
+    "execution": {
+      "executionDelaySeconds": 0,
+      "feePct": 0,
+      "slippagePct": 0,
+      "spreadPct": 0,
+      "failureRate": 0,
+      "unknownRate": 0,
+      "partialRate": 0
+    },
+    "randomSeed": 1
+  },
+  "selectionPeriod": "VALIDATION",
+  "methodology": "Selected before OOS as a limited candidate based on validation downside/cost/churn review; no OOS values used.",
+  "frozenAt": "2026-09-04T00:41:28.998Z",
+  "codeBoundary": "simulation-only",
+  "configHash": "06e3b4214d529e2a02b9b2e3ed0c75321b6fd980b8277206d68403543e087931"
+}

@@ -1,0 +1,21 @@
+{
+  "status": "research_only",
+  "verifiedFacts": [
+    "Production PriceShield calls Blink intra-ledger swap methods.",
+    "Production code has a 1000-sat minimum check for BTC protection swaps.",
+    "Production code does not expose a verified fee, spread, slippage, or delay schedule in this repository.",
+    "Production PriceShield is disabled by default through treasury_state.auto_swap_enabled."
+  ],
+  "simulationAssumptions": {
+    "ideal": { "executionDelaySeconds": 0, "feePct": 0, "spreadPct": 0, "slippagePct": 0, "failureRate": 0, "unknownRate": 0, "partialRate": 0 },
+    "base": { "executionDelaySeconds": 60, "feePct": 0.001, "spreadPct": 0.001, "slippagePct": 0.001, "failureRate": 0.01, "unknownRate": 0.01, "partialRate": 0.01 },
+    "stress": { "executionDelaySeconds": 300, "feePct": 0.005, "spreadPct": 0.01, "slippagePct": 0.01, "failureRate": 0.05, "unknownRate": 0.05, "partialRate": 0.05 }
+  },
+  "unknowns": [
+    "Actual Blink treasury swap fees and spread",
+    "Provider execution latency distribution",
+    "Provider partial execution semantics",
+    "Authoritative post-timeout transaction lookup behavior"
+  ],
+  "notes": "The base and stress values are conservative simulation assumptions, not claims about Blink behavior."
+}
